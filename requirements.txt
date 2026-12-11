@@ -1,0 +1,3 @@
+protobuf>=4.25.3
+cryptography>=42.0.0
+requests>=2.31.0
